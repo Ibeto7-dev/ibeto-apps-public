@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ibeto Apps · Offline</title>
+<script>
+  const english = location.pathname.split('/').includes('en');
+  document.documentElement.lang = english ? 'en' : 'ar';
+  document.documentElement.dir = english ? 'ltr' : 'rtl';
+  try { const pref = localStorage.getItem('ibeto-theme'); if (['dark','light'].includes(pref)) document.documentElement.style.colorScheme = pref; } catch {}
+</script>
+<style>
+  :root {color-scheme:light dark} *{box-sizing:border-box}
+  body{margin:0;min-height:100svh;display:grid;place-items:center;background:light-dark(#f7f7f3,#151614);color:light-dark(#20231d,#f3f5e9);font:1rem/1.8 "Segoe UI",Tahoma,system-ui,sans-serif}
+  main{width:min(540px,90vw);padding:clamp(24px,5vw,48px);border:1px solid light-dark(#d8dbce,#3a3e34);border-radius:18px;background:light-dark(white,#22251f)}
+  bdi{font-size:1.3rem;font-weight:bold} h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.4;margin:1em 0 .3em} p{margin:.3em 0 1.6em}
+  button{background:#ffda43;color:#1b1b12;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:650;cursor:pointer}
+  html[lang=en] [lang=ar],html[lang=ar] [lang=en]{display:none}
+</style></head>
+<body><main><bdi>ibeto Apps</bdi><h1><span lang="ar">أنت غير متصل بالإنترنت</span><span lang="en">You’re offline</span></h1>
+<p><span lang="ar">أعد الاتصال لعرض أحدث معلومات التطبيقات والإصدارات.</span><span lang="en">Reconnect to see current apps and releases.</span></p>
+<button type="button" onclick="location.reload()"><span lang="ar">إعادة المحاولة</span><span lang="en">Retry</span></button></main></body></html>

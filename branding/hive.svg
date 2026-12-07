@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="honey" x1=".15" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff493"/><stop offset=".35" stop-color="#ffdc43"/><stop offset="1" stop-color="#edac0b"/></linearGradient>
+    <linearGradient id="graphite" x2=".7" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#494a40"/><stop offset=".6" stop-color="#282a24"/><stop offset="1" stop-color="#1c1e18"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#886010"/><stop offset=".4" stop-color="#e5ab1e"/><stop offset="1" stop-color="#9c7015"/></linearGradient>
+    <pattern id="mesh" width="69.3" height="120" patternUnits="userSpaceOnUse"><path d="m34.65 0 34.65 20v40L34.65 80 0 60V20zM0 60l-34.65 20v40l34.65 20 34.65-20V80m0 0 34.65-20" stroke="#c8be87" opacity=".22"/></pattern>
+    <filter id="shadow" x="-50%" y="-50%" width="210%" height="230%"><feGaussianBlur stdDeviation="12"/></filter>
+    <g id="block"><path d="m0-51 45 25v62L0 61l-45-25v-62z" fill="#11130f"/><path d="m0-52 45 26v52L0 52l-45-26v-52z" fill="url(#graphite)" stroke="#626257"/><path d="M-44 26 0 52l44-26" stroke="#767363"/></g>
+  </defs>
+  <g transform="matrix(1 .19 -.32 .77 317 240)">
+    <rect x="-410" y="-370" width="820" height="740" fill="url(#mesh)"/>
+    <g opacity=".97">
+      <use href="#block" transform="translate(-118 -106)"/><use href="#block" transform="translate(-23 -106)"/><use href="#block" transform="translate(72 -106)"/>
+      <use href="#block" transform="translate(-165 -23)"/><use href="#block" transform="translate(120 -23)"/><use href="#block" transform="translate(215 -23)"/>
+      <use href="#block" transform="translate(-118 60)"/><use href="#block" transform="translate(-23 60)"/><use href="#block" transform="translate(72 60)"/><use href="#block" transform="translate(167 60)"/>
+      <use href="#block" transform="translate(22 143)"/>
+    </g>
+  </g>
+  <path d="m321 88 119 66-27 115-126 42-117-66 27-115z" fill="#020300" opacity=".86" filter="url(#shadow)"/>
+  <g transform="matrix(1 .16 -.24 .83 308 174)">
+    <path d="m0-138 121 69v158L0 159l-121-70V-69z" fill="url(#edge)" stroke="#906c17" stroke-width="2"/>
+    <path d="m0-139 121 70v139L0 140l-121-70V-69z" fill="url(#honey)" stroke="#fff4a3" stroke-width="2"/>
+    <path d="m0-128 110 63v129L0 128l-110-64V-65z" stroke="#a97909" stroke-opacity=".43"/>
+    <!-- Original ibeto bee, without its square icon background. -->
+    <g transform="translate(-105 -104) scale(1.09)">
+      <g fill="#fffbde"><ellipse cx="66" cy="71" rx="28" ry="17" transform="rotate(40 66 71)"/><ellipse cx="126" cy="71" rx="28" ry="17" transform="rotate(-40 126 71)"/></g>
+      <ellipse cx="96" cy="101" rx="39" ry="50" fill="#1c1c18"/>
+      <path d="M59 91q37 13 74 0v14q-37 13-74 0zm8 34q29 12 58 0l-9 14q-20 10-40 0z" fill="#f7c527"/>
+      <path d="m83 56-9-19m35 19 9-19" stroke="#1c1c18" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
